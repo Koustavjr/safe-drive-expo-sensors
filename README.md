@@ -5,7 +5,7 @@ An app build for safety during driving using expo-sensors and expo-router with z
 ![alt text](assets/Safe-Drive-APP.png)
 
 # Demo
-- Check Demo at: [Safe-Drive-App](https://x.com/KoustavChatter2/status/2063380464132571604?s=20)
+- Check Demo at: [Safe-Drive-App](https://x.com/KoustavChatter2/status/2063384618313883671?s=20)
 
 # APP Flow
 
