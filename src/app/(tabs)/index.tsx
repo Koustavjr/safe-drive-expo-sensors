@@ -44,7 +44,7 @@ export default function DashboardScreen() {
               < Pressable
                 key={s.id}
                 style={styles.sessionRow}
-                onPress={() => router.push("/summary" as any)}
+                onPress={() => router.push("/history" as any)}
               >
                 <View>
 
@@ -72,8 +72,8 @@ export default function DashboardScreen() {
 const styles = StyleSheet.create({
   container: { padding: 24, gap: 20, backgroundColor: '#FFFFFF' },
   heroCard: {
-    backgroundColor: '#F8FAFC', 
-    borderRadius: 24, 
+    backgroundColor: '#F8FAFC',
+    borderRadius: 24,
     padding: 32,
     alignItems: 'center',
     borderWidth: 1,

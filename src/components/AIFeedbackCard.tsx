@@ -3,7 +3,7 @@ import { ActivityIndicator, Pressable, StyleSheet, Text, View } from 'react-nati
 import { useAIFeedback } from '../hooks/useAIFeedback';
 import { DriveSession } from '../types';
 
-const API_KEY = process.env.EXPO_PUBLIC_ANTHROPIC_API_KEY ?? '';
+const API_KEY = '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';
 
 
 interface Props {
