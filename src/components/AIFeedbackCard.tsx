@@ -1,9 +1,8 @@
-import React from 'react';
 import { ActivityIndicator, Pressable, StyleSheet, Text, View } from 'react-native';
 import { useAIFeedback } from '../hooks/useAIFeedback';
 import { DriveSession } from '../types';
 
-const API_KEY = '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';
+const API_KEY = '';
 
 
 interface Props {
